@@ -3,17 +3,20 @@
 ## Source: https://github.com/hexojs/hexo/
 
 # Site
-title: Hexo
-subtitle: ''
-description: ''
-keywords:
-author: John Doe
-language: en
-timezone: ''
+title: 'Xun-Zong'
+subtitle: '寻踪的学习笔记'
+description: '寻踪的小破站,记录一些学习和技术的点滴'
+keywords:'Python, Java, C, Notes'
+author: XunZong
+language: 
+  - zh-CN
+  - en
+  - zh-TW
+timezone: 'Asia/Shanghai'
 
 # URL
 ## Set your site url here. For example, if you use GitHub Page, set url as 'https://username.github.io/project'
-url: http://example.com
+url: https://1228chl.github.io
 permalink: :year/:month/:day/:title/
 permalink_defaults:
 pretty_urls:
