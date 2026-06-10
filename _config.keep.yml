@@ -1,0 +1,346 @@
+## ======================================================================================
+## Hexo Theme Keep
+## 文档: https://keep-docs.xpoet.cn
+## 仓库: https://github.com/XPoet/hexo-theme-keep
+## ======================================================================================
+
+# ---------------------------------------------------------------------------------------
+# 文档: https://keep-docs.xpoet.cn/basis/configuration-guide/base_info.html
+# ---------------------------------------------------------------------------------------
+base_info:
+  # 主题主色调
+  primary_color: "#0066cc"
+
+  # 博客网站标题
+  title: Keep Theme
+
+  # 博客网站作者名
+  author: Keep Team
+
+  # 作者头像，可以使用本地图片路径或图片链接
+  avatar: /images/avatar.svg
+
+  # 网站 LOGO，可以使用本地图片路径或图片链接
+  logo: /images/logo.svg
+
+  # 网站 favicon，可以使用本地图片路径或图片链接
+  favicon: /images/logo.svg
+
+
+# ---------------------------------------------------------------------------------------
+# 文档: https://keep-docs.xpoet.cn/basis/configuration-guide/menu.html
+# ---------------------------------------------------------------------------------------
+# 如果你想启用一个新的导航菜单，你需要创建对应的页面
+# 例如启用 categories，需要执行 `hexo new page categories`
+# 使用 `||` 为导航菜单设置图标，例如 `home: / || fa-solid fa-home`
+menu:
+  home: /                       # || fa-solid fa-home
+  archives: /archives           # || fa-solid fa-box-archive
+  # tags: /tags                 # || fa-solid fa-tags
+  # categories: /categories     # || fa-solid fa-layer-group
+  # links: /links               # || fa-solid fa-link
+  # photos: /photos             # || fa-solid fa-image
+  # tools: /tools               # || fa-solid fa-tools
+  # about: /about               # || fa-solid fa-user-graduate
+  # ......
+
+
+# ---------------------------------------------------------------------------------------
+# 文档: https://keep-docs.xpoet.cn/basis/configuration-guide/first_screen.html
+# ---------------------------------------------------------------------------------------
+first_screen:
+  enable: false  # 可选值: true | false
+
+  # 亮色模式下的首屏背景图，可以使用本地图片路径或图片链接
+  background_img: /images/bg.svg
+
+  # 暗色模式下的首屏背景图，可以使用本地图片路径或图片链接
+  background_img_dark: /images/bg.svg
+
+  # 首屏描述
+  # 可以使用 "||" 表示换行，最多两行
+  description: Keep writing and Keep loving.
+
+  # 如果启用一言，每次进入网站时首屏描述会不同
+  hitokoto: false      # 可选值: true | false
+
+
+# ---------------------------------------------------------------------------------------
+# 文档: https://keep-docs.xpoet.cn/basis/configuration-guide/social_contact.html
+# ---------------------------------------------------------------------------------------
+social_contact:
+  enable: false      # 可选值: true | false
+  links:
+    # 在此填写你的社交平台链接，例如 `github: https://github.com/XPoet`
+    # 如果想要点击打开图片，需要添加前缀 `img | `，同时将链接改为图片链接
+    # 例如 `weixin: img | ./images/qrcode.png`
+    github:          # GitHub
+    weixin:          # 微信
+    qq:              # QQ
+    weibo:           # 微博
+    zhihu:           # 知乎
+    twitter:         # Twitter
+    x:               # X
+    facebook:        # Facebook
+    email:           # 邮箱
+
+
+# ---------------------------------------------------------------------------------------
+# 文档: https://keep-docs.xpoet.cn/basis/configuration-guide/scroll.html
+# ---------------------------------------------------------------------------------------
+scroll:
+  # 页面滚动时顶部显示进度条
+  progress_bar: false  # 可选值: true | false
+
+  # 页面滚动时显示百分比
+  percent: false       # 可选值: true | false
+
+  # 页面滚动时隐藏头部
+  hide_header: true    # 可选值: true | false
+
+
+# ---------------------------------------------------------------------------------------
+# 文档: https://keep-docs.xpoet.cn/basis/configuration-guide/home.html
+# ---------------------------------------------------------------------------------------
+home:
+  # 首页公告
+  announcement:
+
+  # 在首页文章块中显示分类
+  category: false           # 可选值: true | false
+
+  # 在首页文章块中显示标签
+  tag: false                # 可选值: true | false
+
+  # 设置首页文章块的日期类型
+  post_datetime: updated    # 可选值: updated | created
+
+
+# ---------------------------------------------------------------------------------------
+# 文档: https://keep-docs.xpoet.cn/basis/configuration-guide/post.html
+# ---------------------------------------------------------------------------------------
+post:
+  # 文章中的作者徽章
+  author_badge:
+    enable: true         # 可选值: true | false
+
+    # 如果为 true，显示 Lv1, Lv2, Lv3 ...
+    # 如果为 false，显示自定义徽章
+    level_badge: true    # 可选值: true | false
+
+    # 自定义徽章数组，可以填写一个或多个
+    custom_badge: ["One", "Two", "Three"]
+
+  # 文章字数统计
+  # 依赖 Hexo 插件: hexo-wordcount (`npm install hexo-wordcount`)
+  # 参见: https://github.com/willin/hexo-wordcount
+  word_count:
+    wordcount: false     # 文章字数，可选值: true | false
+    min2read: false      # 阅读时长，可选值: true | false
+
+  # 文章日期时间格式
+  datetime_format: "YYYY-MM-DD HH:mm:ss"  # 日期时间格式，例如 "YYYY-MM-DD HH:mm:ss"
+
+  # 文章版权信息
+  copyright_info: false  # 可选值: true | false
+
+  # 文章分享
+  share: false           # 可选值: true | false
+
+  # 赞赏作者
+  reward:
+    enable: false        # 可选值: true | false
+    img_link:            # 收款二维码图片链接
+    text:                # 自定义赞赏文字，可为空
+    icon:                # 自定义赞赏图标，可为空
+
+
+# ---------------------------------------------------------------------------------------
+# 文档: https://keep-docs.xpoet.cn/basis/configuration-guide/code_block.html
+# ---------------------------------------------------------------------------------------
+code_block:
+  # 工具栏包括："代码复制"、"代码块折叠" 和 "代码语言"
+  tools:
+    enable: false            # 可选值: true | false
+    style: default           # 可选值: default | mac
+  highlight_theme: default   # 可选值: default | obsidian
+
+
+# ---------------------------------------------------------------------------------------
+# 文档: https://keep-docs.xpoet.cn/basis/configuration-guide/toc.html
+# ---------------------------------------------------------------------------------------
+toc:
+  enable: false      # 可选值: true | false
+
+  # 自动为目录添加列表编号
+  number: false      # 可选值: true | false
+
+  # 如果为 true，文章中所有级别的目录都会显示，而不是仅显示激活的部分
+  expand_all: false  # 可选值: true | false
+
+  # 如果为 true，每次进入文章页面时自动打开目录
+  init_open: true    # 可选值: true | false
+
+  # 文章页面上目录的布局位置
+  layout: right      # 可选值: left | right
+
+
+# ---------------------------------------------------------------------------------------
+# 文档: https://keep-docs.xpoet.cn/basis/configuration-guide/website_count.html
+# ---------------------------------------------------------------------------------------
+website_count:
+  # 不蒜子
+  # 参见: http://ibruce.info/2015/04/04/busuanzi/
+  busuanzi_count:
+    enable: false     # 可选值: true | false
+    site_uv: false    # 站点访客数，可选值: true | false
+    site_pv: false    # 站点总浏览量，可选值: true | false
+    page_pv: false    # 文章浏览量，可选值: true | false
+
+
+# ---------------------------------------------------------------------------------------
+# 文档: https://keep-docs.xpoet.cn/basis/configuration-guide/local_search.html
+# 依赖 Hexo 插件: hexo-generator-searchdb (`npm install hexo-generator-searchdb`)
+# 参见: https://github.com/theme-next/hexo-generator-searchdb
+# ---------------------------------------------------------------------------------------
+local_search:
+  enable: false   # 可选值: true | false
+  preload: false  # 页面加载时预加载搜索数据，可选值: true | false
+
+
+# ---------------------------------------------------------------------------------------
+# 文档: https://keep-docs.xpoet.cn/basis/configuration-guide/comment.html
+# ---------------------------------------------------------------------------------------
+comment:
+  enable: false   # 可选值: true | false
+  use: valine     # 可选值: valine | gitalk | twikoo | waline | giscus | artalk | disqus
+
+  # Valine
+  # 参见: https://github.com/xCss/Valine
+  #      https://valine.js.org
+  valine:
+    appid:           # 你的 leancloud 应用 appid
+    appkey:          # 你的 leancloud 应用 appkey
+    server_urls:     # 你的服务器地址
+    placeholder:     # 输入框占位符
+
+  # Gitalk
+  # 参见: https://github.com/gitalk/gitalk
+  #      https://gitalk.github.io
+  gitalk:
+    github_id:        # GitHub 仓库所有者
+    github_admins:    # GitHub 管理员（数组类型），可选
+    repository:       # 存放 issues 的仓库名
+    client_id:        # GitHub Application Client ID
+    client_secret:    # GitHub Application Client Secret
+    proxy:            # 用于 CORS 的 GitHub OAuth 请求反向代理
+
+  # Twikoo
+  # 参见: https://github.com/imaegoo/twikoo
+  #      https://twikoo.js.org
+  twikoo:
+    env_id:          # 环境 ID
+    region:          # 环境区域，可为空
+    version: 1.6.39  # Twikoo 版本，默认使用 v1.6.39
+
+  # Waline
+  # 参见: https://github.com/walinejs/waline
+  #      https://waline.js.org/guide/get-started.html
+  waline:
+    server_url:         # 服务器地址
+    reaction: false     # 表情反应，可选值: true | false
+    version: 3.3.2      # Waline 版本，默认使用 v3.3.2
+
+  # Giscus
+  # 参见: https://github.com/giscus/giscus
+  #      https://giscus.app
+  # 请在 https://giscus.app 生成你的配置项
+  giscus:
+    repo:
+    repo_id:
+    category: Announcements    # 建议使用 Announcements
+    category_id:
+    reactions_enabled: false   # 可选值: true | false
+
+  # Artalk
+  # 参见: https://github.com/ArtalkJS/Artalk
+  #      https://artalk.js.org
+  artalk:
+    server:                    # 服务器地址
+
+  # Disqus
+  # 参见: https://disqus.com/
+  disqus:
+    shortname:                 # Disqus 短名
+
+
+# ---------------------------------------------------------------------------------------
+# 文档: https://keep-docs.xpoet.cn/basis/configuration-guide/rss.html
+# 依赖 Hexo 插件: hexo-generator-feed (`npm install hexo-generator-feed`)
+# 参见: https://github.com/hexojs/hexo-generator-feed
+# ---------------------------------------------------------------------------------------
+rss:
+  enable: false  # 可选值: true | false
+
+
+# ---------------------------------------------------------------------------------------
+# 文档: https://keep-docs.xpoet.cn/basis/configuration-guide/lazyload.html
+# ---------------------------------------------------------------------------------------
+lazyload:
+  enable: false  # 可选值: true | false
+
+
+# ---------------------------------------------------------------------------------------
+# 文档: https://keep-docs.xpoet.cn/basis/configuration-guide/cdn.html
+# ---------------------------------------------------------------------------------------
+cdn:
+  enable: false       # 可选值: true | false
+  provider: cdnjs     # 可选值: cdnjs | jsdelivr | unpkg
+
+
+# ---------------------------------------------------------------------------------------
+# 文档: https://keep-docs.xpoet.cn/basis/configuration-guide/pjax.html
+# ---------------------------------------------------------------------------------------
+pjax:
+  enable: false  # 可选值: true | false
+
+
+# ---------------------------------------------------------------------------------------
+# 文档: https://keep-docs.xpoet.cn/basis/configuration-guide/footer.html
+# ---------------------------------------------------------------------------------------
+footer:
+  since: 2020            # 网站起始年份，可为空
+  word_count: false      # 可选值: true | false
+
+  site_deploy:
+    enable: false        # 可选值: true | false
+    provider: github     # 可选值: github | vercel | netlify | cloudflare | gitee | aliyun | tencent_cloud | upyun
+    url:                 # 你的部署平台链接，可为空
+
+  record:
+    enable: false        # 可选值: true | false
+    list:
+      - code:            # 网站备案号
+        link:            # 备案链接，可为空
+      # 例如:
+      # - code: 京ICP备12345678号
+      # - link: https://beian.miit.gov.cn
+
+
+# ---------------------------------------------------------------------------------------
+# 文档: https://keep-docs.xpoet.cn/basis/configuration-guide/inject.html
+# ---------------------------------------------------------------------------------------
+inject:
+  enable: false  # 可选值: true | false
+  css:
+    -
+    # 例如:
+    # - /css/custom-1.css
+    # - /css/custom-2.css
+    # - ...
+  js:
+    -
+    # 例如:
+    # - /js/custom-1.js
+    # - /js/custom-2.js
+    # - ...

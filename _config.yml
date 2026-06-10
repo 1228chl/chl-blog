@@ -3,16 +3,17 @@
 ## Source: https://github.com/hexojs/hexo/
 
 # Site
-title: 'Xun-Zong'
-subtitle: '寻踪的学习笔记'
-description: '寻踪的小破站,记录一些学习和技术的点滴'
-keywords:'Python, Java, C, Notes'
+title: 寻踪的小破站
+subtitle: 寻踪的学习笔记 | Welcome to my blog!
+description: 寻踪的小破站,记录一些学习和技术的点滴
+keywords: Python, Java, C, Notes
 author: XunZong
+avatar: https://raw.githubusercontent.com/1228chl/chl-blog/main/source/images/avatar_activate.jpg
 language: 
   - zh-CN
   - en
   - zh-TW
-timezone: 'Asia/Shanghai'
+timezone: Asia/Shanghai
 
 # URL
 ## Set your site url here. For example, if you use GitHub Page, set url as 'https://username.github.io/project'
@@ -99,9 +100,18 @@ ignore:
 # Extensions
 ## Plugins: https://hexo.io/plugins/
 ## Themes: https://hexo.io/themes/
-theme: stellar
+theme: keep
 
 # Deployment
 ## Docs: https://hexo.io/docs/one-command-deployment
 deploy:
   type: ''
+
+# Browser-sync
+## https://www.browsersync.io/docs/options
+# browser_sync:
+#   logLevel: info
+#   ghostMode:
+#     scroll: true
+#     forms: true
+#     clicks: true
